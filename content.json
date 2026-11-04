@@ -1,8 +1,8 @@
 {
-  "month": "July",
+  "month": "October",
   "year": "2026",
   "ceo_desk": {
-    "message": "Every new quarter is a reminder that progress isn't defined by where we begin, but by the choices we make every day. Let's challenge ourselves to think bigger, embrace change with confidence, and turn every opportunity into meaningful growth. Together, let's build a quarter we'll be proud to look back on.",
+    "message": "October was a month of progress and celebrations at BiztechCS. With the launch of our updated website, we took another step forward in strengthening our digital presence. The festive season has brought wonderful energy to our workplace, adding moments of joy and togetherness.",
     "ceo_name": "Maulik Shah",
     "ceo_title": "Founder & CEO"
   },
@@ -14,63 +14,105 @@
   ],
   "acknowledging_excellence": [
     {
-      "client_label": "",
-      "testimonial": "",
+      "client_label": "Deb Henderson, APsystems",
+      "testimonial": "I've been working with your guys for many years (since around 2012) and have really valued your support over the years. Chaitali and Jignesh are knowledgeable, responsive, and always a pleasure to work with. It's reassuring to know I can count on them whenever something comes up.",
       "logo_url": ""
     },
     {
-      "client_label": "",
-      "testimonial": "",
+      "client_label": "Zack Huang, CRMJetty on Salesforce AppExchange",
+      "testimonial": "CRM Jetty has been an incredible partner to work with. Led by Chaitali, the team takes great effort to understand all requirements of my business operations, in order to develop the best solution that solves my needs. They also go through great lengths to ensure that portal information and maintenance information is delivered in-depth, so I can troubleshoot and continue the daily upkeep of my portal. I would like to personally thank Tushar, Poonam, Aniket and Heema as well for their great work attitude and prompt delivery of information/fixes.",
       "logo_url": ""
     }
   ],
   "hr": {
     "events": [
       {
-        "title": "",
-        "photos": []
+        "title": "Tech Dandiya 4.0 – Navratri Celebration 2026",
+        "photos": [
+          "../Row%20Data/events/event1/01%20-%20Venue%20entrance%20-%203012f7d4.png",
+          "../Row%20Data/events/event1/02%20-%20Tech%20Dandiya%20logo%20-%204aa2e2bb.png",
+          "../Row%20Data/events/event1/03%20-%20Team%20photo%20-%20b3f18e3c.png",
+          "../Row%20Data/events/event1/04%20-%20Garba%20-%2034752e17.png",
+          "../Row%20Data/events/event1/05%20-%20Garba%20-%206442a1cb.png",
+          "../Row%20Data/events/event1/06%20-%20Garba%20-%20cc9158f2.png",
+          "../Row%20Data/events/event1/07%20-%20Garba%20-%20ea943c03.png",
+          "../Row%20Data/events/event1/08%20-%20Winners%20-%205631cd6a.png",
+          "../Row%20Data/events/event1/09%20-%20Winners%20-%20dc119ecc.png"
+        ]
       },
       {
-        "title": "",
-        "photos": []
+        "title": "Diwali Celebration 2026",
+        "photos": [
+          "../Row%20Data/events/event2/01%20-%20Rangoli%20-%2012.jpg",
+          "../Row%20Data/events/event2/02%20-%20Reception%20decor%20-%2017.jpg",
+          "../Row%20Data/events/event2/03%20-%20Diwali%20hamper.jpg",
+          "../Row%20Data/events/event2/04%20-%20Celebrating%20together%20-%208.jpg",
+          "../Row%20Data/events/event2/05%20-%20Leadership%20-%2010.jpg",
+          "../Row%20Data/events/event2/06%20-%20Leadership%20-%204.jpg",
+          "../Row%20Data/events/event2/07%20-%20Leadership%20-%207.jpg",
+          "../Row%20Data/events/event2/08%20-%20Team%20-%202.jpg",
+          "../Row%20Data/events/event2/09%20-%20Team%20-%203.jpg",
+          "../Row%20Data/events/event2/10%20-%20Team%20-%205.jpg",
+          "../Row%20Data/events/event2/11%20-%20Team%20-%206.jpg",
+          "../Row%20Data/events/event2/12%20-%20Team%20-%209.jpg",
+          "../Row%20Data/events/event2/13%20-%20Team%20-%201.jpg",
+          "../Row%20Data/events/event2/14%20-%20Team%20-%2013.jpg",
+          "../Row%20Data/events/event2/15%20-%20Full%20team%20-%2011.jpg",
+          "../Row%20Data/events/event2/16%20-%20Full%20team%20-%2014.jpg",
+          "../Row%20Data/events/event2/17%20-%20Full%20team%20-%2015.jpg",
+          "../Row%20Data/events/event2/18%20-%20Full%20team%20-%2016.jpg"
+        ]
       },
       {
-        "title": "",
-        "photos": []
+        "title": "R&R Activity: Crack it, Click it, Sing it!",
+        "photos": [
+          "../Row%20Data/events/event3/01%20-%20Crack%20it%20-%20Diwali%20puzzle.png",
+          "../Row%20Data/events/event3/02%20-%20Winners.png",
+          "../Row%20Data/events/event3/03%20-%20Team.png",
+          "../Row%20Data/events/event3/04%20-%20Team%20close-up.png",
+          "../Row%20Data/events/event3/05%20-%20Cheering.png",
+          "../Row%20Data/events/event3/06%20-%20Group%20photo.png"
+        ]
       }
     ]
   },
   "rewards": {
     "awards": [
       {
-        "title": "Appreciation Award",
-        "folder": "",
-        "recipients": [
-          {
-            "name": "Anjana Solanki",
-            "designation": "Team Lead",
-            "image_url": "../Row%20Data/awards/Appreciation%20Award%20-%20Anjana%20Solanki%20-%20Team%20Lead.jpg"
-          },
-          {
-            "name": "Khushbu Dave",
-            "designation": "Sr. Software Engineer",
-            "image_url": "../Row%20Data/awards/Appreciation%20Award%20-%20Khushbu%20Dave%20-%20Sr.%20Software%20Engineer.jpg"
-          },
-          {
-            "name": "Nirav Joshi",
-            "designation": "Business Development Executive",
-            "image_url": "../Row%20Data/awards/Appreciation%20Award%20-%20Nirav%20Joshi%20-%20Business%20Development%20Executive.jpeg"
-          }
-        ]
-      },
-      {
         "title": "Project Excellence Award",
         "folder": "",
         "recipients": [
           {
-            "name": "Chive Project Team (Harsh, Nirali, Nidhi, Shreenath, Arjun)",
+            "name": "Best Team of the Quarter",
             "designation": "",
-            "image_url": "../Row%20Data/awards/Project%20Excellence%20Award%20-%20Chive%20Project%20Team%20%28Harsh%2C%20Nirali%2C%20Nidhi%2C%20Shreenath%2C%20Arjun%29.jpg"
+            "image_url": "../Row%20Data/awards/01%20-%20Project%20Excellence%20Award%20-%20Best%20Team%20of%20the%20Quarter.jpg"
+          },
+          {
+            "name": "TalentXpand Team",
+            "designation": "",
+            "image_url": "../Row%20Data/awards/01%20-%20Project%20Excellence%20Award%20-%20TalentXpand%20Team.jpg"
+          }
+        ]
+      },
+      {
+        "title": "Spotlight Award",
+        "folder": "",
+        "recipients": [
+          {
+            "name": "Vrushti Shah",
+            "designation": "SEO Executive",
+            "image_url": "../Row%20Data/awards/02%20-%20Spotlight%20Award%20-%20Vrushti%20Shah%20-%20SEO%20Executive.jpg"
+          }
+        ]
+      },
+      {
+        "title": "Appreciation Award",
+        "folder": "",
+        "recipients": [
+          {
+            "name": "Mahir Ajmeri",
+            "designation": "Digital Marketing Executive",
+            "image_url": "../Row%20Data/awards/03%20-%20Appreciation%20Award%20-%20Mahir%20Ajmeri%20-%20Digital%20Marketing%20Executive.jpg"
           }
         ]
       }
@@ -78,123 +120,86 @@
   },
   "anniversaries": [
     {
+      "years": 15,
+      "names": [
+        "Vijay Parmar"
+      ]
+    },
+    {
+      "years": 14,
+      "names": [
+        "Alpesh Patel",
+        "Haresh Prajapati"
+      ]
+    },
+    {
       "years": 13,
       "names": [
-        "Viral savaj"
+        "Pratik Shah"
       ]
     },
     {
       "years": 11,
       "names": [
-        "Tushar Avugandey",
-        "Bhamini Prajapati"
+        "Nikita Makwana"
       ]
     },
     {
       "years": 10,
       "names": [
-        "Dhaval Panara"
-      ]
-    },
-    {
-      "years": 7,
-      "names": [
-        "Dhvani Prajapati",
-        "Tushar Jadav",
-        "Ghanshyam Bhilavala",
-        "Rishabh Rana"
-      ]
-    },
-    {
-      "years": 6,
-      "names": [
-        "Adil Dhada",
-        "Vipul Vasava",
-        "Dhruvi Parmar",
-        "Vaibhav Shah",
-        "Shaikh Mo. Zaid Mo. Sharif"
+        "Hardik Darji"
       ]
     },
     {
       "years": 5,
       "names": [
-        "Sehal Bansal",
-        "Shyam Kamani",
-        "Vishal Parmar",
-        "Akshaykumar Dake"
+        "Arjun Patel",
+        "Maheshvri Gausvami"
       ]
     },
     {
       "years": 4,
       "names": [
-        "Vaibhav Sathwara",
-        "Gaurav Siddhapathaki",
-        "Sahil Dalsaniya",
-        "Hard Dharajiya",
-        "Hemant Varvariya",
-        "Jignesh Dhandhukiya",
-        "Anil Luhar",
-        "Anjana Gajjar",
-        "Kiran Nandaniya"
+        "Manav Mer"
       ]
     },
     {
-      "years": 3,
+      "years": 1,
       "names": [
-        "Amisha Darji",
-        "Vatsal Solanki",
-        "Mansi Mistry",
-        "Rahul Pranami",
-        "Nidhi Rajput"
-      ]
-    },
-    {
-      "years": 2,
-      "names": [
-        "Nilesh Negi"
+        "Pooja Dahale"
       ]
     }
   ],
   "new_joinees": [
     {
-      "name": "Advait Solanki",
-      "designation": "Business Development Intern",
-      "image_url": "../Row%20Data/new_joinee/Advait%20Solanki%20-%20Business%20Development%20Intern.jpeg"
-    },
-    {
-      "name": "Arpi Shah",
-      "designation": "Sales Automation Analyst",
-      "image_url": "../Row%20Data/new_joinee/Arpi%20Shah%20-%20Sales%20Automation%20Analyst.jpeg"
-    },
-    {
-      "name": "Vraj Patel",
-      "designation": "Digital Marketing Executive",
-      "image_url": "../Row%20Data/new_joinee/Vraj%20Patel%20-%20Digital%20Marketing%20Executive.jpeg"
+      "name": "Palash Patel",
+      "designation": "Senior Business Development Executive",
+      "image_url": "../Row%20Data/new_joinee/Palash%20Patel%20-%20Senior%20Business%20Development%20Executive.jpg"
     }
   ],
-  "new_customers": [],
-  "announcements": [
+  "new_customers": [
     {
-      "name": "Independence Day Celebration - Copy",
-      "image_url": "../Row%20Data/announcement/Independence%20Day%20Celebration%20-%20Copy.png"
+      "name": "Housing360",
+      "image_url": "../Row%20Data/new_customer/Housing360.png"
     }
   ],
+  "announcements": [],
   "certifications": [],
   "new_openings": {
     "positions": [
       {
-        "title": "SEO Executive",
-        "experience": "Fresher",
+        "title": "Senior Solution Architect",
+        "experience": "15+ years",
         "openings": 1
       },
       {
         "title": "Business Development Executive",
-        "experience": "2+ years",
-        "openings": 2
+        "experience": "1+ years",
+        "openings": 1
       },
       {
-        "title": "System Administrator",
-        "experience": "2+ years",
+        "title": "Business Analyst",
+        "experience": "3+ years",
         "openings": 1
       }
     ],
@@ -203,22 +208,22 @@
   "marketing": {
     "blog_posts": [
       {
-        "title": "Odoo Go Live Checklist 20 Things To Varify Before Cutover",
-        "url": "https://www.biztechcs.com/blog/odoo-go-live-checklist-20-things-to-varify-before-cutover/",
-        "image_url": "../Row%20Data/marketing/blogs/Go-Live-Checklist-Clipboard-with-a-GO-Toggle-scaled.webp"
+        "title": "Why Your Odoo Integrations Keep Failing Silently: A Guide to Webhook Retry Strategies",
+        "url": "https://www.biztechcs.com/blog/why-odoo-integrations-failing-silently-odoo-webhook-retry-strategy-guide/",
+        "image_url": "../Row%20Data/marketing/blogs/01-odoo-webhook-retry-strategy.webp"
       },
       {
-        "title": "Build Internal Knowledge Base With Llm",
-        "url": "https://www.biztechcs.com/blog/build-internal-knowledge-base-with-llm/",
-        "image_url": "../Row%20Data/marketing/blogs/Data-Structure-%E2%80%94-AI-Knowledge-Core-Grounded-in-Documents-scaled.webp"
+        "title": "The Different Types of AI Chatbots, and Which One Your Business Actually Needs",
+        "url": "https://www.biztechcs.com/blog/types-of-ai-chatbots-which-one-your-business-needs/",
+        "image_url": "../Row%20Data/marketing/blogs/02-types-of-ai-chatbots.webp"
       }
     ],
     "view_all_url": "https://www.biztechcs.com/blog/"
   },
   "image_urls": {
     "ceo_photo": "../Row%20Data/ceo/Maulik03-1.png",
-    "campaign_banner": "../Row%20Data/campaign_banner/ChatGPT%20Image%20Aug%203%2C%202026%2C%2006_42_18%20PM.png",
-    "hr_wellness_banner": "../Row%20Data/hr_wellness/Wellness%20%26%20HR%20Corner%20-%20August.png"
+    "campaign_banner": "../Row%20Data/campaign_banner/ISMS%20Awareness%20-%20Protect%20What%20Matters.png",
+    "hr_wellness_banner": "../Row%20Data/hr_wellness/Wellness%20%26%20HR%20Corner%20-%20November%202026.png"
   },
   "footer": {
     "address": "C/801 Dev Aurum Commercial, Anandnagar Cross Road Prahalad Nagar, Satellite, Ahmedabad, Gujarat 380015",
@@ -245,5 +250,10 @@
     "title": "",
     "photos": []
   },
-  "_na_sections": []
+  "_na_sections": [
+    "announcements",
+    "certifications",
+    "training",
+    "workshop"
+  ]
 }
