@@ -1246,9 +1246,19 @@ def parse_content_sheet(wb: openpyxl.Workbook) -> dict:
 
         # ── Acknowledging Excellence (repeatable: one row per entry) ──────
         elif field == "excellence":
+            quote, label = cell_str(val), cell_str(extra)
+            if master:
+                # One Content cell holds both, so the label would just repeat
+                # the quote. A last line starting with a dash names the client
+                # instead: "...great team.\n— Deb Henderson, APsystems".
+                lines = quote.splitlines()
+                label = ""
+                if len(lines) > 1 and lines[-1].lstrip().startswith(("—", "–", "-")):
+                    label = lines[-1].strip().lstrip("—–- ").strip()
+                    quote = "\n".join(lines[:-1]).strip()
             data["acknowledging_excellence"].append({
-                "client_label": cell_str(extra),
-                "testimonial":  cell_str(val),
+                "client_label": label,
+                "testimonial":  quote,
                 "logo_url":     cell_str(drive),   # resolved later
             })
         elif field == "excellence_client":       # legacy single-entry fields

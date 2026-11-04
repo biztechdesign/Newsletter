@@ -162,7 +162,7 @@
   }
   .customer-card img {
     max-width: 100%;
-    max-height: 60px;
+    max-height: 80px;
     display: inline-block;
   }
 
@@ -913,12 +913,14 @@
         <div class="award-card">
           <div class="award-card-header">{{ award.title }}</div>
           {% if entry.is_duo %}
-            <div class="award-duo">
+            {# As many columns as recipients, up to 3 — two winners shouldn't leave an empty third slot. #}
+            {% set duo_cols = [award.recipients|length, 3]|min %}
+            <div class="award-duo" style="grid-template-columns: repeat({{ duo_cols }}, 1fr);">
               {% for photo in a_photos %}
               <img class="award-card-photo" src="{{ photo }}" alt="Award Photo">
               {% endfor %}
             </div>
-            <div class="award-duo-footer">
+            <div class="award-duo-footer" style="grid-template-columns: repeat({{ duo_cols }}, 1fr);">
               {% for recipient in award.recipients %}
               <div class="award-card-footer">
                 <div class="award-name">{{ recipient.name }}</div>
