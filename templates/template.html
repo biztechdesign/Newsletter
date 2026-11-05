@@ -165,6 +165,38 @@
     max-height: 80px;
     display: inline-block;
   }
+  /* A lone logo with a write-up: logo and text share one full-width card. */
+  .customer-feature {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+    margin-top: 28px;
+    padding: 28px 36px;
+    text-align: left;
+  }
+  .customer-feature-logo {
+    flex: 0 0 150px;
+    text-align: center;
+    padding-right: 32px;
+    border-right: 1px solid #E5E9EC;
+  }
+  .customer-feature-logo img { max-height: 120px; }
+  .customer-feature-name {
+    font-family: 'Poppins', sans-serif;
+    font-size: 18px;
+    font-weight: 700;
+    color: #34AFBF;
+    margin-bottom: 8px;
+  }
+  .customer-feature-text {
+    font-size: 15px;
+    line-height: 1.65;
+    color: #444;
+  }
+  @media (max-width: 480px) {
+    .customer-feature { flex-direction: column; text-align: center; gap: 16px; }
+    .customer-feature-logo { flex-basis: auto; padding-right: 0; border-right: 0; }
+  }
 
   /* ── 4. DELIVERY INSIGHTS ───────────────────────────────────── */
   .sec-delivery {
@@ -799,6 +831,18 @@
       <h2 class="section-title">Newly <span>Added Customers</span></h2>
       <div class="section-icon"><img src="{{ icon_customers }}" alt=""></div>
     </div>
+    {% if new_customers|length == 1 and new_customers_note %}
+    {% set customer = new_customers[0] %}
+    <div class="customer-card customer-feature">
+      <div class="customer-feature-logo">
+        <img src="{{ customer.image_url }}" alt="{{ customer.name }}">
+      </div>
+      <div>
+        <div class="customer-feature-name">{{ customer.name }}</div>
+        <div class="customer-feature-text">{{ new_customers_note }}</div>
+      </div>
+    </div>
+    {% else %}
     <div class="new-customers-grid">
       {% for customer in new_customers %}
       <div class="customer-card">
@@ -806,6 +850,7 @@
       </div>
       {% endfor %}
     </div>
+    {% endif %}
   </section>
   {% endif %}
 

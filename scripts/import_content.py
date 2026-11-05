@@ -1335,6 +1335,11 @@ def parse_content_sheet(wb: openpyxl.Workbook) -> dict:
         elif field == "new_customer":
             name = cell_str(val)
             raw  = cell_str(drive)
+            if master and name:
+                # Master sheet: the logos come from the folder, so Content is a
+                # short write-up shown beside a lone logo (see template.html).
+                data["new_customers_note"] = name
+                name = ""
             if not name:
                 # Folder-based: any logo image files, no naming convention required
                 if raw and raw not in data.get("_new_customer_folder_urls", []):
