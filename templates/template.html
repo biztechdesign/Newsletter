@@ -181,13 +181,6 @@
     border-right: 1px solid #E5E9EC;
   }
   .customer-feature-logo img { max-height: 120px; }
-  .customer-feature-name {
-    font-family: 'Poppins', sans-serif;
-    font-size: 18px;
-    font-weight: 700;
-    color: #34AFBF;
-    margin-bottom: 8px;
-  }
   .customer-feature-text {
     font-size: 15px;
     line-height: 1.65;
@@ -837,10 +830,7 @@
       <div class="customer-feature-logo">
         <img src="{{ customer.image_url }}" alt="{{ customer.name }}">
       </div>
-      <div>
-        <div class="customer-feature-name">{{ customer.name }}</div>
-        <div class="customer-feature-text">{{ new_customers_note }}</div>
-      </div>
+      <div class="customer-feature-text">{{ new_customers_note }}</div>
     </div>
     {% else %}
     <div class="new-customers-grid">
