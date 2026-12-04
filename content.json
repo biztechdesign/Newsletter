@@ -1,8 +1,8 @@
 {
-  "month": "July",
+  "month": "November",
   "year": "2026",
   "ceo_desk": {
-    "message": "Every new quarter is a reminder that progress isn't defined by where we begin, but by the choices we make every day. Let's challenge ourselves to think bigger, embrace change with confidence, and turn every opportunity into meaningful growth. Together, let's build a quarter we'll be proud to look back on.",
+    "message": "November was filled with festive cheer as we celebrated Diwali and enjoyed a refreshing festive break. As we step into December, let's carry that positive energy forward, embrace new opportunities, and celebrate the joy of Christmas.\n\nHere's to ending the year on a happy and meaningful note!",
     "ceo_name": "Maulik Shah",
     "ceo_title": "Founder & CEO"
   },
@@ -27,8 +27,18 @@
   "hr": {
     "events": [
       {
-        "title": "",
-        "photos": []
+        "title": "Goonj: Joy of Sharing Month",
+        "photos": [
+          "../Row%20Data/events/event1/01%20-%20Donations%20arriving.jpg",
+          "../Row%20Data/events/event1/02%20-%20Bringing%20donations%20in.jpg",
+          "../Row%20Data/events/event1/03%20-%20Packing%20toys.jpg",
+          "../Row%20Data/events/event1/04%20-%20Donations%20collected.jpg",
+          "../Row%20Data/events/event1/05%20-%20Tree%20plantation%20-%20Ri%20Bhoi%20Meghalaya.jpg",
+          "../Row%20Data/events/event1/06%20-%20Pond%20restoration%20-%20Korba%20Chhattisgarh.jpg",
+          "../Row%20Data/events/event1/07%20-%20Check%20dam%20-%20Ashoknagar%20Madhya%20Pradesh.jpg",
+          "../Row%20Data/events/event1/08%20-%20Rahat%20floods%20-%20West%20Champaran%20Bihar.jpg",
+          "../Row%20Data/events/event1/09%20-%20Rahat%20floods%20-%20Belagavi%20Karnataka.jpg"
+        ]
       },
       {
         "title": "",
@@ -47,30 +57,9 @@
         "folder": "",
         "recipients": [
           {
-            "name": "Anjana Solanki",
-            "designation": "Team Lead",
-            "image_url": "../Row%20Data/awards/Appreciation%20Award%20-%20Anjana%20Solanki%20-%20Team%20Lead.jpg"
-          },
-          {
-            "name": "Khushbu Dave",
+            "name": "Vishal Parmar",
             "designation": "Sr. Software Engineer",
-            "image_url": "../Row%20Data/awards/Appreciation%20Award%20-%20Khushbu%20Dave%20-%20Sr.%20Software%20Engineer.jpg"
-          },
-          {
-            "name": "Nirav Joshi",
-            "designation": "Business Development Executive",
-            "image_url": "../Row%20Data/awards/Appreciation%20Award%20-%20Nirav%20Joshi%20-%20Business%20Development%20Executive.jpeg"
-          }
-        ]
-      },
-      {
-        "title": "Project Excellence Award",
-        "folder": "",
-        "recipients": [
-          {
-            "name": "Chive Project Team (Harsh, Nirali, Nidhi, Shreenath, Arjun)",
-            "designation": "",
-            "image_url": "../Row%20Data/awards/Project%20Excellence%20Award%20-%20Chive%20Project%20Team%20%28Harsh%2C%20Nirali%2C%20Nidhi%2C%20Shreenath%2C%20Arjun%29.jpg"
+            "image_url": "../Row%20Data/awards/01%20-%20Appreciation%20Award%20-%20Vishal%20Parmar%20-%20Sr.%20Software%20Engineer.jpg"
           }
         ]
       }
@@ -78,123 +67,84 @@
   },
   "anniversaries": [
     {
-      "years": 13,
+      "years": 8,
       "names": [
-        "Viral savaj"
-      ]
-    },
-    {
-      "years": 11,
-      "names": [
-        "Tushar Avugandey",
-        "Bhamini Prajapati"
-      ]
-    },
-    {
-      "years": 10,
-      "names": [
-        "Dhaval Panara"
-      ]
-    },
-    {
-      "years": 7,
-      "names": [
-        "Dhvani Prajapati",
-        "Tushar Jadav",
-        "Ghanshyam Bhilavala",
-        "Rishabh Rana"
-      ]
-    },
-    {
-      "years": 6,
-      "names": [
-        "Adil Dhada",
-        "Vipul Vasava",
-        "Dhruvi Parmar",
-        "Vaibhav Shah",
-        "Shaikh Mo. Zaid Mo. Sharif"
-      ]
-    },
-    {
-      "years": 5,
-      "names": [
-        "Sehal Bansal",
-        "Shyam Kamani",
-        "Vishal Parmar",
-        "Akshaykumar Dake"
+        "Mohit Dhanwani"
       ]
     },
     {
       "years": 4,
       "names": [
-        "Vaibhav Sathwara",
-        "Gaurav Siddhapathaki",
-        "Sahil Dalsaniya",
-        "Hard Dharajiya",
-        "Hemant Varvariya",
-        "Jignesh Dhandhukiya",
-        "Anil Luhar",
-        "Anjana Gajjar",
-        "Kiran Nandaniya"
+        "Harsh Kagathara",
+        "Dhruv Patel"
       ]
     },
     {
       "years": 3,
       "names": [
-        "Amisha Darji",
-        "Vatsal Solanki",
-        "Mansi Mistry",
-        "Rahul Pranami",
-        "Nidhi Rajput"
+        "Rahul Bhavsar",
+        "Krina Patel"
       ]
     },
     {
       "years": 2,
       "names": [
-        "Nilesh Negi"
+        "Divyang Sonchhatra",
+        "Nirali Joshi"
+      ]
+    },
+    {
+      "years": 1,
+      "names": [
+        "Gunjan Ganatra",
+        "Vedanshi Bhagat"
       ]
     }
   ],
   "new_joinees": [
     {
-      "name": "Advait Solanki",
-      "designation": "Business Development Intern",
-      "image_url": "../Row%20Data/new_joinee/Advait%20Solanki%20-%20Business%20Development%20Intern.jpeg"
-    },
-    {
-      "name": "Arpi Shah",
-      "designation": "Sales Automation Analyst",
-      "image_url": "../Row%20Data/new_joinee/Arpi%20Shah%20-%20Sales%20Automation%20Analyst.jpeg"
-    },
-    {
-      "name": "Vraj Patel",
-      "designation": "Digital Marketing Executive",
-      "image_url": "../Row%20Data/new_joinee/Vraj%20Patel%20-%20Digital%20Marketing%20Executive.jpeg"
+      "name": "Rohit Gajjam",
+      "designation": "Lead Generation Executive",
+      "image_url": "../Row%20Data/new_joinee/Rohit%20Gajjam%20-%20Lead%20Generation%20Executive.jpeg"
     }
   ],
   "new_customers": [],
   "announcements": [
     {
-      "name": "Independence Day Celebration - Copy",
-      "image_url": "../Row%20Data/announcement/Independence%20Day%20Celebration%20-%20Copy.png"
+      "name": "Christmas Celebration",
+      "image_url": "../Row%20Data/announcement/01%20-%20Christmas%20Celebration.png"
+    },
+    {
+      "name": "Biztech Spectra 2026",
+      "image_url": "../Row%20Data/announcement/02%20-%20Biztech%20Spectra%202026.jpg"
     }
   ],
   "certifications": [],
   "new_openings": {
     "positions": [
       {
-        "title": "SEO Executive",
-        "experience": "Fresher",
+        "title": "Senior Solution Architect",
+        "experience": "10+ years",
         "openings": 1
       },
       {
-        "title": "Business Development Executive",
-        "experience": "2+ years",
-        "openings": 2
+        "title": "Project Manager/Sr. Project Manager",
+        "experience": "8+ years",
+        "openings": 1
       },
       {
-        "title": "System Administrator",
-        "experience": "2+ years",
+        "title": "Business Development Executive (Inbound)",
+        "experience": "3 to 5 years",
+        "openings": 1
+      },
+      {
+        "title": "Business Development Executive (Outbound)",
+        "experience": "2 to 4 years",
+        "openings": 1
+      },
+      {
+        "title": "Business Analyst",
+        "experience": "3+ years",
         "openings": 1
       }
     ],
@@ -203,22 +153,22 @@
   "marketing": {
     "blog_posts": [
       {
-        "title": "Odoo Go Live Checklist 20 Things To Varify Before Cutover",
-        "url": "https://www.biztechcs.com/blog/odoo-go-live-checklist-20-things-to-varify-before-cutover/",
-        "image_url": "../Row%20Data/marketing/blogs/Go-Live-Checklist-Clipboard-with-a-GO-Toggle-scaled.webp"
+        "title": "How to Set Up an AI Center of Excellence in a Mid-Size Company",
+        "url": "https://www.biztechcs.com/blog/how-to-set-up-an-ai-center-of-excellence-in-a-mid-size-company/",
+        "image_url": "../Row%20Data/marketing/blogs/01-ai-center-of-excellence.webp"
       },
       {
-        "title": "Build Internal Knowledge Base With Llm",
-        "url": "https://www.biztechcs.com/blog/build-internal-knowledge-base-with-llm/",
-        "image_url": "../Row%20Data/marketing/blogs/Data-Structure-%E2%80%94-AI-Knowledge-Core-Grounded-in-Documents-scaled.webp"
+        "title": "AI Voice Agents for Business: Use Cases, Costs and How to Get Started",
+        "url": "https://www.biztechcs.com/blog/ai-voice-agents-for-business/",
+        "image_url": "../Row%20Data/marketing/blogs/02-ai-voice-agents.webp"
       }
     ],
     "view_all_url": "https://www.biztechcs.com/blog/"
   },
   "image_urls": {
     "ceo_photo": "../Row%20Data/ceo/Maulik03-1.png",
-    "campaign_banner": "../Row%20Data/campaign_banner/ChatGPT%20Image%20Aug%203%2C%202026%2C%2006_42_18%20PM.png",
-    "hr_wellness_banner": "../Row%20Data/hr_wellness/Wellness%20%26%20HR%20Corner%20-%20August.png"
+    "campaign_banner": "../Row%20Data/campaign_banner/ISMS%20Awareness%20-%20November%202026.png",
+    "hr_wellness_banner": "../Row%20Data/hr_wellness/HR%20%26%20Wellness%20Corner%20-%20December%202026.png"
   },
   "footer": {
     "address": "C/801 Dev Aurum Commercial, Anandnagar Cross Road Prahalad Nagar, Satellite, Ahmedabad, Gujarat 380015",
@@ -245,5 +195,9 @@
     "title": "",
     "photos": []
   },
-  "_na_sections": []
+  "_na_sections": [
+    "certifications",
+    "training",
+    "workshop"
+  ]
 }

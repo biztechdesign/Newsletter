@@ -9,7 +9,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
-    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Poppins:wght@800&family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&display=swap"
     rel="stylesheet" />
   <style>
     * {
@@ -147,16 +147,13 @@
     class="mobile_table">
     <tr>
       <td valign="top" style="padding: 30px 0 30px 50px" class="biztech_logo">
-        <img src="{{ logo_img }}" alt="Biztech" height="58" width="289" title="biztechcs" />
+        <img src="{{ logo_img }}" alt="Biztech" height="58" width="289" />
       </td>
-      <td align="right" style="padding: 30px 50px 30px 0">
-        <h1 style="font-size: 36px; font-weight: 800; font-family: Roboto, sans-serif; margin: 0 0 2px">
-          {{ month }}
-
-          <span style="font-size: 36px; color: #35b0bf">{{ year }}</span>
+      <td align="right" valign="middle" style="padding: 30px 50px 30px 0">
+        <!-- Matches the preview's .nl-month header (template.html). -->
+        <h1 style="font-size: 36px; font-weight: 800; font-family: Poppins, Arial, sans-serif; color: #1a1a1a; letter-spacing: -0.5px; margin: 0">
+          {{ month }} <span style="font-size: 36px; color: #34AFBF">{{ year }}</span>
         </h1>
-        <p style="color: #737373; font-weight: 500; font-size: 17px; line-height: 22px; margin: 0; max-width: 62%">
-          Activities in a nutshell for the month of {{ month }} {{ year }}</p>
       </td>
     </tr>
   </table>
@@ -168,7 +165,7 @@
     class="mobile_table">
     <tr>
       <td colspan="2" align="center">
-        <img src="{{ section.url }}" alt="{{ section.alt }}" height="{{ section.height }}" width="800" title="{{ section.alt }}" style="vertical-align: top;" />
+        <img src="{{ section.url }}" alt="{{ section.alt }}" height="{{ section.height }}" width="800" style="vertical-align: top;" />
       </td>
     </tr>
   </table>
@@ -182,7 +179,7 @@
 
     <tr>
       <td colspan="2" style="text-align: center">
-        <img src="{{ marketing.bg_url }}" alt="Marketing Highlights" title="Marketing Highlights" height="{{ marketing.bg_height }}" width="800">
+        <img src="{{ marketing.bg_url }}" alt="Marketing Highlights" height="{{ marketing.bg_height }}" width="800">
       </td>
     </tr>
 
@@ -221,7 +218,7 @@
     class="mobile_table">
     <tr>
       <td colspan="2" align="center">
-        <img src="{{ section.url }}" alt="{{ section.alt }}" height="{{ section.height }}" width="800" title="{{ section.alt }}" style="vertical-align: top;" />
+        <img src="{{ section.url }}" alt="{{ section.alt }}" height="{{ section.height }}" width="800" style="vertical-align: top;" />
       </td>
     </tr>
   </table>

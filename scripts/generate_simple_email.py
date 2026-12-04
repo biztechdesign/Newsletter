@@ -31,6 +31,7 @@ Usage:
 Run this after screenshot_sections.py has produced this month's PNGs.
 """
 
+import hashlib
 import json
 import os
 import sys
@@ -157,6 +158,18 @@ def hosted_base(month: str, year: str) -> str:
     return HOSTED_SECTIONS_BASE.format(month=month, year=year).rstrip("/")
 
 
+def image_url(base_url: str, path: Path) -> str:
+    """
+    URL for a section PNG, tagged with a short hash of its contents.
+
+    Re-uploading a fixed image keeps its filename, so without this Gmail's
+    image proxy and browser caches go on showing the old one. The tag changes
+    only when the file does; the server ignores the query string.
+    """
+    digest = hashlib.sha1(path.read_bytes()).hexdigest()[:8]
+    return f"{base_url}/{path.name}?v={digest}"
+
+
 def expand_parts(stem: str, sec_dir: Path) -> list[str]:
     """
     The filename stems for a section, in order.
@@ -181,7 +194,7 @@ def resolve_sections(pairs, base_url, sec_dir, scale):
                 continue
             _w, h = png_size(path, scale)
             resolved.append({
-                "url": f"{base_url}/{stem}.png",
+                "url": image_url(base_url, path),
                 "alt": alt,
                 "height": h,
             })
@@ -212,7 +225,7 @@ def resolve_marketing(base_url, data, sec_dir, scale):
         display_h = round(h * BLOG_DISPLAY_WIDTH / w) if w else h
         title = title_by_url.get(href) or (posts[i].get("title", "") if i < len(posts) else "")
         blogs.append({
-            "url": f"{base_url}/{path.name}",
+            "url": image_url(base_url, path),
             "width": BLOG_DISPLAY_WIDTH,
             "height": display_h,
             "href": href,
@@ -220,7 +233,7 @@ def resolve_marketing(base_url, data, sec_dir, scale):
         })
 
     return {
-        "bg_url": f"{base_url}/Marketing-Highlights.png",
+        "bg_url": image_url(base_url, bg_path),
         "bg_height": bg_h,
         "blogs": blogs,
         "view_all_url": data["marketing"]["view_all_url"],

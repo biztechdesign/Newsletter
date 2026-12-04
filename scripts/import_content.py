@@ -509,10 +509,13 @@ def parse_new_joinees(files: list[dict]) -> list[dict]:
 def parse_named_images(files: list[dict]) -> list[dict]:
     """
     Customer logos, announcement banners and certificates all follow the same
-    shape: any filename, the stem carried through as the name.
+    shape: any filename, the stem carried through as the name. A leading
+    order number ("01 - Christmas Celebration") only sets the order, as it
+    does for awards, so it is dropped from the name.
     Returns a list of {name, image_url}.
     """
-    return [{"name": f["stem"], "image_url": f["url"]} for f in files]
+    return [{"name": re.sub(r"^\d+\s*(?:--|-)\s*", "", f["stem"]), "image_url": f["url"]}
+            for f in files]
 
 
 # Words that appear in exported filenames without saying anything about which
@@ -1246,9 +1249,19 @@ def parse_content_sheet(wb: openpyxl.Workbook) -> dict:
 
         # ── Acknowledging Excellence (repeatable: one row per entry) ──────
         elif field == "excellence":
+            quote, label = cell_str(val), cell_str(extra)
+            if master:
+                # One Content cell holds both, so the label would just repeat
+                # the quote. A last line starting with a dash names the client
+                # instead: "...great team.\n— Deb Henderson, APsystems".
+                lines = quote.splitlines()
+                label = ""
+                if len(lines) > 1 and lines[-1].lstrip().startswith(("—", "–", "-")):
+                    label = lines[-1].strip().lstrip("—–- ").strip()
+                    quote = "\n".join(lines[:-1]).strip()
             data["acknowledging_excellence"].append({
-                "client_label": cell_str(extra),
-                "testimonial":  cell_str(val),
+                "client_label": label,
+                "testimonial":  quote,
                 "logo_url":     cell_str(drive),   # resolved later
             })
         elif field == "excellence_client":       # legacy single-entry fields
@@ -1325,6 +1338,11 @@ def parse_content_sheet(wb: openpyxl.Workbook) -> dict:
         elif field == "new_customer":
             name = cell_str(val)
             raw  = cell_str(drive)
+            if master and name:
+                # Master sheet: the logos come from the folder, so Content is a
+                # short write-up shown beside a lone logo (see template.html).
+                data["new_customers_note"] = name
+                name = ""
             if not name:
                 # Folder-based: any logo image files, no naming convention required
                 if raw and raw not in data.get("_new_customer_folder_urls", []):

@@ -48,7 +48,7 @@ ROWS = [
     (3,  "Monthly Company Expo/Exhibition Photos",      "Parth Pandya", "expo",                 "Row Data/expo",            "Optional heading. Photos go in the folder."),
     (4,  "New Logos Added (New Clients/Projects)",      "Pratik",     "new_customer",           "Row Data/new_customer",    "Logos go in the folder, any filenames."),
     (5,  "Delivery Insights (If any)",                  "Manish & Jay", "delivery",             "Row Data/delivery",        "The write-up. Client logo goes in the folder."),
-    (6,  "Response from Client to Employees (If Any)",  "Manish & Jay", "excellence",           "Row Data/excellence",      "The quote. Client logo goes in the folder."),
+    (6,  "Response from Client to Employees (If Any)",  "Manish & Jay", "excellence",           "Row Data/excellence",      "The quote, then a last line: — Client name. Client logo goes in the folder."),
     (7,  "Customer Testimonials (If received)",         "Manish & Jay", "excellence",           "Row Data/excellence",      "A second quote, same as above."),
     (8,  "Monthly HR Events",                           "Nikita",     "hr_event1",              "Row Data/events/event1",   "Event name. Photos go in the folder."),
     (9,  "Monthly HR Events (2nd event)",               "Nikita",     "hr_event2",              "Row Data/events/event2",   "Second event, if there is one."),
