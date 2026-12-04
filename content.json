@@ -112,7 +112,11 @@
   "announcements": [
     {
       "name": "Christmas Celebration",
-      "image_url": "../Row%20Data/announcement/Christmas%20Celebration.png"
+      "image_url": "../Row%20Data/announcement/01%20-%20Christmas%20Celebration.png"
+    },
+    {
+      "name": "Biztech Spectra 2026",
+      "image_url": "../Row%20Data/announcement/02%20-%20Biztech%20Spectra%202026.jpg"
     }
   ],
   "certifications": [],
