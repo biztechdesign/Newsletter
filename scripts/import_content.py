@@ -509,10 +509,13 @@ def parse_new_joinees(files: list[dict]) -> list[dict]:
 def parse_named_images(files: list[dict]) -> list[dict]:
     """
     Customer logos, announcement banners and certificates all follow the same
-    shape: any filename, the stem carried through as the name.
+    shape: any filename, the stem carried through as the name. A leading
+    order number ("01 - Christmas Celebration") only sets the order, as it
+    does for awards, so it is dropped from the name.
     Returns a list of {name, image_url}.
     """
-    return [{"name": f["stem"], "image_url": f["url"]} for f in files]
+    return [{"name": re.sub(r"^\d+\s*(?:--|-)\s*", "", f["stem"]), "image_url": f["url"]}
+            for f in files]
 
 
 # Words that appear in exported filenames without saying anything about which
