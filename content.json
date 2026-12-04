@@ -1,8 +1,8 @@
 {
-  "month": "October",
+  "month": "November",
   "year": "2026",
   "ceo_desk": {
-    "message": "October was a month of progress and celebrations at BiztechCS. With the launch of our updated website, we took another step forward in strengthening our digital presence. The festive season has brought wonderful energy to our workplace, adding moments of joy and togetherness.",
+    "message": "November was filled with festive cheer as we celebrated Diwali and enjoyed a refreshing festive break. As we step into December, let's carry that positive energy forward, embrace new opportunities, and celebrate the joy of Christmas.\n\nHere's to ending the year on a happy and meaningful note!",
     "ceo_name": "Maulik Shah",
     "ceo_title": "Founder & CEO"
   },
@@ -14,110 +14,52 @@
   ],
   "acknowledging_excellence": [
     {
-      "client_label": "Deb Henderson, APsystems",
-      "testimonial": "I've been working with your guys for many years (since around 2012) and have really valued your support over the years. Chaitali and Jignesh are knowledgeable, responsive, and always a pleasure to work with. It's reassuring to know I can count on them whenever something comes up.",
+      "client_label": "",
+      "testimonial": "",
       "logo_url": ""
     },
     {
-      "client_label": "Zack Huang, CRMJetty on Salesforce AppExchange",
-      "testimonial": "CRM Jetty has been an incredible partner to work with. Led by Chaitali, the team takes great effort to understand all requirements of my business operations, in order to develop the best solution that solves my needs. They also go through great lengths to ensure that portal information and maintenance information is delivered in-depth, so I can troubleshoot and continue the daily upkeep of my portal. I would like to personally thank Tushar, Poonam, Aniket and Heema as well for their great work attitude and prompt delivery of information/fixes.",
+      "client_label": "",
+      "testimonial": "",
       "logo_url": ""
     }
   ],
   "hr": {
     "events": [
       {
-        "title": "Tech Dandiya 4.0 – Navratri Celebration 2026",
+        "title": "Goonj: Joy of Sharing Month",
         "photos": [
-          "../Row%20Data/events/event1/01%20-%20Venue%20entrance%20-%203012f7d4.png",
-          "../Row%20Data/events/event1/02%20-%20Tech%20Dandiya%20logo%20-%204aa2e2bb.png",
-          "../Row%20Data/events/event1/03%20-%20Team%20photo%20-%20b3f18e3c.png",
-          "../Row%20Data/events/event1/04%20-%20Garba%20-%2034752e17.png",
-          "../Row%20Data/events/event1/05%20-%20Garba%20-%206442a1cb.png",
-          "../Row%20Data/events/event1/06%20-%20Garba%20-%20cc9158f2.png",
-          "../Row%20Data/events/event1/07%20-%20Garba%20-%20ea943c03.png",
-          "../Row%20Data/events/event1/08%20-%20Winners%20-%205631cd6a.png",
-          "../Row%20Data/events/event1/09%20-%20Winners%20-%20dc119ecc.png"
+          "../Row%20Data/events/event1/01%20-%20Donations%20arriving.jpg",
+          "../Row%20Data/events/event1/02%20-%20Bringing%20donations%20in.jpg",
+          "../Row%20Data/events/event1/03%20-%20Packing%20toys.jpg",
+          "../Row%20Data/events/event1/04%20-%20Donations%20collected.jpg",
+          "../Row%20Data/events/event1/05%20-%20Tree%20plantation%20-%20Ri%20Bhoi%20Meghalaya.jpg",
+          "../Row%20Data/events/event1/06%20-%20Pond%20restoration%20-%20Korba%20Chhattisgarh.jpg",
+          "../Row%20Data/events/event1/07%20-%20Check%20dam%20-%20Ashoknagar%20Madhya%20Pradesh.jpg",
+          "../Row%20Data/events/event1/08%20-%20Rahat%20floods%20-%20West%20Champaran%20Bihar.jpg",
+          "../Row%20Data/events/event1/09%20-%20Rahat%20floods%20-%20Belagavi%20Karnataka.jpg"
         ]
       },
       {
-        "title": "Diwali Celebration 2026",
-        "photos": [
-          "../Row%20Data/events/event2/01%20-%20Reception%20decor%20-%2017.jpg",
-          "../Row%20Data/events/event2/02%20-%20Rangoli%20-%2012.jpg",
-          "../Row%20Data/events/event2/03%20-%20Diwali%20gift.jpg",
-          "../Row%20Data/events/event2/04%20-%20Leadership%20-%204.jpg",
-          "../Row%20Data/events/event2/05%20-%20Leadership%20-%2010.jpg",
-          "../Row%20Data/events/event2/06%20-%20Leadership%20-%207.jpg",
-          "../Row%20Data/events/event2/07%20-%20Team%20-%202.jpg",
-          "../Row%20Data/events/event2/08%20-%20Team%20-%203.jpg",
-          "../Row%20Data/events/event2/09%20-%20Team%20-%205.jpg",
-          "../Row%20Data/events/event2/10%20-%20Team%20-%206.jpg",
-          "../Row%20Data/events/event2/11%20-%20Team%20-%209.jpg",
-          "../Row%20Data/events/event2/12%20-%20Team%20-%201.jpg",
-          "../Row%20Data/events/event2/13%20-%20Team%20-%2013.jpg",
-          "../Row%20Data/events/event2/14%20-%20Admin%20team.jpg",
-          "../Row%20Data/events/event2/15%20-%20HR%20team.jpg",
-          "../Row%20Data/events/event2/16%20-%20SP%20team.jpg",
-          "../Row%20Data/events/event2/17%20-%20Full%20team%20-%2011.jpg",
-          "../Row%20Data/events/event2/18%20-%20Full%20team%20-%2014.jpg",
-          "../Row%20Data/events/event2/19%20-%20Full%20team%20-%2015.jpg",
-          "../Row%20Data/events/event2/20%20-%20Full%20team%20-%2016.jpg",
-          "../Row%20Data/events/event2/21%20-%20Celebrating%20together%20-%208.jpg",
-          "../Row%20Data/events/event2/22%20-%20Full%20team%20-%20Group%201.jpg",
-          "../Row%20Data/events/event2/23%20-%20Full%20team%20-%20Group%202.jpg"
-        ]
+        "title": "",
+        "photos": []
       },
       {
-        "title": "R&R Activity: Crack it, Click it, Sing it!",
-        "photos": [
-          "../Row%20Data/events/event3/01%20-%20Crack%20it%20-%20Diwali%20puzzle.png",
-          "../Row%20Data/events/event3/02%20-%20Winners.png",
-          "../Row%20Data/events/event3/03%20-%20Team.png",
-          "../Row%20Data/events/event3/04%20-%20Team%20close-up.png",
-          "../Row%20Data/events/event3/05%20-%20Cheering.png",
-          "../Row%20Data/events/event3/06%20-%20Group%20photo.png"
-        ]
+        "title": "",
+        "photos": []
       }
     ]
   },
   "rewards": {
     "awards": [
       {
-        "title": "Project Excellence Award",
-        "folder": "",
-        "recipients": [
-          {
-            "name": "Best Team of the Quarter",
-            "designation": "",
-            "image_url": "../Row%20Data/awards/01%20-%20Project%20Excellence%20Award%20-%20Best%20Team%20of%20the%20Quarter.jpg"
-          },
-          {
-            "name": "TalentXpand Team",
-            "designation": "",
-            "image_url": "../Row%20Data/awards/01%20-%20Project%20Excellence%20Award%20-%20TalentXpand%20Team.jpg"
-          }
-        ]
-      },
-      {
-        "title": "Spotlight Award",
-        "folder": "",
-        "recipients": [
-          {
-            "name": "Vrushti Shah",
-            "designation": "SEO Executive",
-            "image_url": "../Row%20Data/awards/02%20-%20Spotlight%20Award%20-%20Vrushti%20Shah%20-%20SEO%20Executive.jpg"
-          }
-        ]
-      },
-      {
         "title": "Appreciation Award",
         "folder": "",
         "recipients": [
           {
-            "name": "Mahir Ajmeri",
-            "designation": "Digital Marketing Executive",
-            "image_url": "../Row%20Data/awards/03%20-%20Appreciation%20Award%20-%20Mahir%20Ajmeri%20-%20Digital%20Marketing%20Executive.jpg"
+            "name": "Vishal Parmar",
+            "designation": "Sr. Software Engineer",
+            "image_url": "../Row%20Data/awards/01%20-%20Appreciation%20Award%20-%20Vishal%20Parmar%20-%20Sr.%20Software%20Engineer.jpg"
           }
         ]
       }
@@ -125,81 +67,75 @@
   },
   "anniversaries": [
     {
-      "years": 15,
+      "years": 8,
       "names": [
-        "Vijay Parmar"
-      ]
-    },
-    {
-      "years": 14,
-      "names": [
-        "Alpesh Patel",
-        "Haresh Prajapati"
-      ]
-    },
-    {
-      "years": 13,
-      "names": [
-        "Pratik Shah"
-      ]
-    },
-    {
-      "years": 11,
-      "names": [
-        "Nikita Makwana"
-      ]
-    },
-    {
-      "years": 10,
-      "names": [
-        "Hardik Darji"
-      ]
-    },
-    {
-      "years": 5,
-      "names": [
-        "Arjun Patel",
-        "Maheshvri Gausvami"
+        "Mohit Dhanwani"
       ]
     },
     {
       "years": 4,
       "names": [
-        "Manav Mer"
+        "Harsh Kagathara",
+        "Dhruv Patel"
+      ]
+    },
+    {
+      "years": 3,
+      "names": [
+        "Rahul Bhavsar",
+        "Krina Patel"
+      ]
+    },
+    {
+      "years": 2,
+      "names": [
+        "Divyang Sonchhatra",
+        "Nirali Joshi"
       ]
     },
     {
       "years": 1,
       "names": [
-        "Pooja Dahale"
+        "Gunjan Ganatra",
+        "Vedanshi Bhagat"
       ]
     }
   ],
   "new_joinees": [
     {
-      "name": "Palash Patel",
-      "designation": "Senior Business Development Executive",
-      "image_url": "../Row%20Data/new_joinee/Palash%20Patel%20-%20Senior%20Business%20Development%20Executive.jpg"
+      "name": "Rohit Gajjam",
+      "designation": "Lead Generation Executive",
+      "image_url": "../Row%20Data/new_joinee/Rohit%20Gajjam%20-%20Lead%20Generation%20Executive.jpeg"
     }
   ],
-  "new_customers": [
+  "new_customers": [],
+  "announcements": [
     {
-      "name": "Housing360",
-      "image_url": "../Row%20Data/new_customer/Housing360.png"
+      "name": "Christmas Celebration",
+      "image_url": "../Row%20Data/announcement/Christmas%20Celebration.png"
     }
   ],
-  "announcements": [],
   "certifications": [],
   "new_openings": {
     "positions": [
       {
         "title": "Senior Solution Architect",
-        "experience": "15+ years",
+        "experience": "10+ years",
         "openings": 1
       },
       {
-        "title": "Business Development Executive",
-        "experience": "1+ years",
+        "title": "Project Manager/Sr. Project Manager",
+        "experience": "8+ years",
+        "openings": 1
+      },
+      {
+        "title": "Business Development Executive (Inbound)",
+        "experience": "3 to 5 years",
+        "openings": 1
+      },
+      {
+        "title": "Business Development Executive (Outbound)",
+        "experience": "2 to 4 years",
         "openings": 1
       },
       {
@@ -213,22 +149,22 @@
   "marketing": {
     "blog_posts": [
       {
-        "title": "Why Your Odoo Integrations Keep Failing Silently: A Guide to Webhook Retry Strategies",
-        "url": "https://www.biztechcs.com/blog/why-odoo-integrations-failing-silently-odoo-webhook-retry-strategy-guide/",
-        "image_url": "../Row%20Data/marketing/blogs/01-odoo-webhook-retry-strategy.webp"
+        "title": "How to Set Up an AI Center of Excellence in a Mid-Size Company",
+        "url": "https://www.biztechcs.com/blog/how-to-set-up-an-ai-center-of-excellence-in-a-mid-size-company/",
+        "image_url": "../Row%20Data/marketing/blogs/01-ai-center-of-excellence.webp"
       },
       {
-        "title": "The Different Types of AI Chatbots, and Which One Your Business Actually Needs",
-        "url": "https://www.biztechcs.com/blog/types-of-ai-chatbots-which-one-your-business-needs/",
-        "image_url": "../Row%20Data/marketing/blogs/02-types-of-ai-chatbots.webp"
+        "title": "AI Voice Agents for Business: Use Cases, Costs and How to Get Started",
+        "url": "https://www.biztechcs.com/blog/ai-voice-agents-for-business/",
+        "image_url": "../Row%20Data/marketing/blogs/02-ai-voice-agents.webp"
       }
     ],
     "view_all_url": "https://www.biztechcs.com/blog/"
   },
   "image_urls": {
     "ceo_photo": "../Row%20Data/ceo/Maulik03-1.png",
-    "campaign_banner": "../Row%20Data/campaign_banner/ISMS%20Awareness%20-%20Protect%20What%20Matters.png",
-    "hr_wellness_banner": "../Row%20Data/hr_wellness/Wellness%20%26%20HR%20Corner%20-%20November%202026.png"
+    "campaign_banner": "../Row%20Data/campaign_banner/ISMS%20Awareness%20-%20November%202026.png",
+    "hr_wellness_banner": "../Row%20Data/hr_wellness/HR%20%26%20Wellness%20Corner%20-%20December%202026.png"
   },
   "footer": {
     "address": "C/801 Dev Aurum Commercial, Anandnagar Cross Road Prahalad Nagar, Satellite, Ahmedabad, Gujarat 380015",
@@ -256,10 +192,8 @@
     "photos": []
   },
   "_na_sections": [
-    "announcements",
     "certifications",
     "training",
     "workshop"
-  ],
-  "new_customers_note": "Housing360 is a smart living and housing society management platform designed to connect residents, manage security, and streamline daily operations."
+  ]
 }
